@@ -1,2 +1,4 @@
 *.sql linguist-detectable=true
 *.sql linguist-language=SQL
+sql/**/*.sql linguist-detectable=true
+sql/**/*.sql linguist-language=SQL
