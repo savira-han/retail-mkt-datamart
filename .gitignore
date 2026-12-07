@@ -33,3 +33,5 @@ data/warehouse/*.db
 
 # IDE
 .vscode/
+
+.gitattributes

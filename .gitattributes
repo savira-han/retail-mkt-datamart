@@ -2,3 +2,8 @@
 *.sql linguist-language=SQL
 sql/**/*.sql linguist-detectable=true
 sql/**/*.sql linguist-language=SQL
+
+*.py linguist-detectable=true
+*.py linguist-language=python
+src/**/*.py linguist-detectable=true
+src/**/*.py linguist-language=python
